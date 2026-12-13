@@ -1,0 +1,32 @@
+
+{
+  "paging": {
+    "page": 1,
+    "count": 1,
+    "maxPage": 1,
+    "itemsTotal": 1,
+    "prevUrl": null,
+    "nextUrl": null
+  },
+  "packages": [
+    {
+      "id": "xuptertv",
+      "title": "XuperTV",
+      "manifest": {
+        "id": "com.webosflux.xuptertv.fidelity",
+        "version": "3.1.123",
+        "type": "web",
+        "title": "XuperTV",
+        "appDescription": "XuperTV para LG webOS",
+        "sourceUrl": "https://github.com/cristianco7/XUPER-HYDRA-PORT-WEBOS",
+        "rootRequired": false,
+        "ipkUrl": "https://github.com/cristianco7/XUPER-HYDRA-PORT-WEBOS/releases/download/v3.1.123/com.webosflux.xuptertv.fidelity_3.1.123_all.ipk",
+        "ipkHash": {
+          "sha256": "331674b047947780d8c2d1dcf82b6724a0fabfae813414575df9434d782d82ad"
+        }
+      },
+      "pool": "non-free",
+      "shortDescription": "XuperTV v3.1.123 para LG webOS"
+    }
+  ]
+}
